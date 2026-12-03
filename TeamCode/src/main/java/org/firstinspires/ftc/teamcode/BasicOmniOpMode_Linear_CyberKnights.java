@@ -112,12 +112,12 @@ public class BasicOmniOpMode_Linear_CyberKnights extends LinearOpMode {
         // when you first test your robot, push the left joystick forward and observe the direction the wheels turn.
         // Reverse the direction (flip FORWARD <-> REVERSE ) of any wheel that runs backward
         // Keep testing until ALL the wheels move the robot forward when you push the left joystick forward.
-        frontLeftDrive.setDirection(DcMotor.Direction.REVERSE);
+        frontLeftDrive.setDirection(DcMotor.Direction.FORWARD);
         backLeftDrive.setDirection(DcMotor.Direction.REVERSE);
         frontRightDrive.setDirection(DcMotor.Direction.REVERSE);
         backRightDrive.setDirection(DcMotor.Direction.FORWARD);
         launcher1.setDirection(DcMotor.Direction.REVERSE);
-        launcher2.setDirection(DcMotor.Direction.FORWARD);
+        launcher2.setDirection(DcMotor.Direction.REVERSE);
 
 
         // Wait for the game to start (driver presses START)
@@ -138,7 +138,7 @@ public class BasicOmniOpMode_Linear_CyberKnights extends LinearOpMode {
 
             intake.setPower(gamepad1.right_trigger);
             launcher1.setPower(gamepad2.right_trigger);
-            launcher2.setPower(gamepad2.left_trigger);
+            launcher2.setPower(gamepad2.right_trigger);
             // Combine the joystick requests for each axis-motion to determine each wheel's power.
             // Set up a variable for each drive wheel to save the power level for telemetry.
             double frontLeftPower  = axial + lateral + yaw;

@@ -117,7 +117,7 @@ public class BasicOmniOpMode_Linear_CyberKnights extends LinearOpMode {
         frontRightDrive.setDirection(DcMotor.Direction.REVERSE);
         backRightDrive.setDirection(DcMotor.Direction.FORWARD);
         launcher1.setDirection(DcMotor.Direction.REVERSE);
-        launcher2.setDirection(DcMotor.Direction.REVERSE);
+        launcher2.setDirection(DcMotor.Direction.FORWARD);
 
 
         // Wait for the game to start (driver presses START)
@@ -138,7 +138,7 @@ public class BasicOmniOpMode_Linear_CyberKnights extends LinearOpMode {
 
             intake.setPower(gamepad1.right_trigger);
             launcher1.setPower(gamepad2.right_trigger);
-            launcher2.setPower(gamepad2.right_trigger);
+            launcher2.setPower(gamepad2.left_trigger);
             // Combine the joystick requests for each axis-motion to determine each wheel's power.
             // Set up a variable for each drive wheel to save the power level for telemetry.
             double frontLeftPower  = axial + lateral + yaw;
